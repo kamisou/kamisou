@@ -1,7 +1,7 @@
 <a href="https://games.kamisou.dev"><img src="img/banner.svg" width="100%" alt="kamisou, sobre uma captura do Ansuz Dagaz: masmorra de pedra com heras e um facho de luz. Ansuz Dagaz está em desenvolvimento ativo"></a>
 
 <p align="center">
-  Oi, eu sou o João Marcos. Trabalho com desenvolvimento de software, principalmente mobile com Flutter e, cada vez mais, backend.<br>
+  Oi, eu sou o João Marcos. Trabalho como dev fullstack, com forte experiência em mobile, principalmente com Flutter.<br>
   Fora do trabalho, gosto de criar as coisas que eu mesmo quero usar ou jogar, como o Ansuz Dagaz, um dungeon crawler em desenvolvimento ativo.
 </p>
 
