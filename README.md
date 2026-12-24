@@ -2,7 +2,7 @@
 
 <p align="center">
   Oi, eu sou o João Marcos. Trabalho como dev fullstack, com forte experiência em mobile, principalmente com Flutter.<br>
-  Fora do trabalho, gosto de criar as coisas que eu mesmo quero usar ou jogar, como o Ansuz Dagaz, um dungeon crawler em desenvolvimento ativo.
+  Fora do trabalho, gosto de criar as coisas que eu mesmo quero usar ou jogar.
 </p>
 
 <p align="center">
