@@ -1,4 +1,4 @@
-<a href="https://games.kamisou.dev"><img src="img/banner.svg" width="100%" alt="kamisou, sobre uma captura do Ansuz Dagaz: masmorra de pedra com heras e um facho de luz. Ansuz Dagaz está em desenvolvimento ativo"></a>
+<img src="img/banner.svg" width="100%" alt="kamisou">
 
 <p align="center">
   Oi, eu sou o João Marcos. Trabalho como dev fullstack, com forte experiência em mobile, principalmente com Flutter.<br>
@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://kamisou.dev"><img src="https://img.shields.io/badge/kamisou.dev-ef4444?style=for-the-badge&logo=icloud&logoColor=white" alt="kamisou.dev"></a>
   <a href="https://www.linkedin.com/in/kamisou"><img src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://games.kamisou.dev"><img src="https://img.shields.io/badge/jogar%20devbuild%20de%20Ansuz%20Dagaz-161616?style=for-the-badge&logo=retroarch&logoColor=white" alt="jogar devbuild de Ansuz Dagaz"></a>
 </p>
 
 <h2 align="center">Destaques</h2>
